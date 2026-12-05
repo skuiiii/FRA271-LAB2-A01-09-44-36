@@ -1,0 +1,33 @@
+
+=== Lab 2.2 Stepper  ลำดับรอบ: C -> S -> F -> P -> A   ชุดข้อมูล: C:\Users\sky70\Downloads\RMX_Temp\Lab2_2_Stepper\data_stp ===
+เวลาโดยประมาณ: 43 นาที
+ตรวจก่อนเริ่ม
+  [ ] 5V_SEL = E5V , Adapter 24V เสียบ , USB เสียบ , ไฟ LD2 กระพริบ 1 Hz
+  [ ] DRV8825: M0 PB15  M1 PB14  M2 PB13  EN PB1  DIR PB2  STEP PC8 , สายเฟส A/B ถูกคู่
+  [ ] Encoder: 5V->3V3  GND->GND  A->PA7  B->PA6
+  [ ] ถอดก้านวัดแรงบิดออก เพลาหมุนอิสระ  ติดเทปที่ coupling (ใช้ในรอบ C)
+  [ ] stp_test หมุนได้แล้ว
+Vref ที่ตั้งไว้ (V) เช่น 0.5 (Enter = ไม่ระบุ): 0.38
+Current limit = 0.76 A
+ทุกข้อพร้อมแล้ว กด Enter เพื่อเริ่ม (จากนี้รันเองจนจบ ยืนดูมอเตอร์ไว้) 
+
+------ รอบ C  (1/5, ผ่านไป 0 นาที) ------
+
+[รอบ C] เพลาหมุนอิสระ ติดเทปที่ coupling
+        จะสั่ง FULL step 100 Hz นาน 20 s (= 2000 step) ทิศละครั้ง  นับว่าเทปหมุนครบกี่รอบ
+[C_dir0] FULL 1/1  ความถี่สูงสุด 100 Hz  ใช้เวลา 22 s
+   บันทึก C_dir0.mat (21.5 s, 21501 จุด)
+  encoder อ่านได้ 9.64 รอบ (ถ้า 200 step/รอบ ควรได้ 10.0)
+  [C_dir0] นับเทปได้กี่รอบ (Enter = ไม่ได้นับ ใช้ 200 step/รอบ): 
+[C_dir1] FULL 1/1  ความถี่สูงสุด 100 Hz  ใช้เวลา 22 s
+   บันทึก C_dir1.mat (21.5 s, 21518 จุด)
+  encoder อ่านได้ 8.15 รอบ (ถ้า 200 step/รอบ ควรได้ 10.0)
+  [C_dir1] นับเทปได้กี่รอบ (Enter = ไม่ได้นับ ใช้ 200 step/รอบ): 
+
+  step ต่อรอบ = 200.0  (ตั้งไว้ 200)  [สมมติ ไม่ได้นับ]
+  สเกล encoder K = 0.8896  (1.000 = rad/s จากบอร์ดถูกต้อง)
+  เครื่องหมาย w: DIR0 = -1 , DIR1 = +1
+[Warning: K ห่างจาก 1: rad/s ที่บอร์ดส่งมาไม่ตรงความเร็วจริง ตารางจะหารด้วย K ให้อัตโนมัติ\nให้รายงานค่า K นี้ และใช้ตรวจ rpm ของ Lab 2.1 ด้วย] 
+[> In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('stp_run>phaseC', 'C:\Users\sky70\Downloads\RMX_Temp\Lab2_2_Stepper\stp_run.m', 123)" style="font-weight:bold">stp_run>phaseC</a> (<a href="matlab: opentoline('C:\Users\sky70\Downloads\RMX_Temp\Lab2_2_Stepper\stp_run.m',123,0)">line 123</a>)
+In <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('stp_run', 'C:\Users\sky70\Downloads\RMX_Temp\Lab2_2_Stepper\stp_run.m', 68)" style="font-weight:bold">stp_run</a> (<a href="matlab: opentoline('C:\Users\sky70\Downloads\RMX_Temp\Lab2_2_Stepper\stp_run.m',68,0)">line 68</a>)] 
+พักให้มอเตอร์เย็น 20 s (driver ปิดอยู่)
